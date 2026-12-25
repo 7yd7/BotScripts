@@ -48,5 +48,10 @@
     "url": "itms-services://?action=download-manifest&url=https://delta.bz/manifest.plist",
     "lootlabs": "https://lootdest.org/s?RmFLBc21",
     "updatedAt": 1792004399340
+  },
+  "Codex Android": {
+    "url": "https://cdn.robloxscripts.gg/android/codex-1.1.2.apk",
+    "lootlabs": "https://loot-link.com/s?CcD3V7eH",
+    "updatedAt": 1798160528517
   }
 }
